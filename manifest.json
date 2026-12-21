@@ -1,6 +1,5 @@
 {
   "body-adventure": {
-    "bundle_id": "com.nazoauk.bodyadventure",
     "en_name": "Body Adventure",
     "locale": "en-US",
     "offline_only": true,
@@ -8,7 +7,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/body-adventure/"
   },
   "circuit-world": {
-    "bundle_id": "com.nazoauk.circuitworld",
     "en_name": "Circuit World",
     "locale": "en-US",
     "offline_only": true,
@@ -16,7 +14,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/circuit-world/"
   },
   "clean-home": {
-    "bundle_id": "com.nazoauk.cleanhome",
     "en_name": "Home Rescue -Tidy Up Game-",
     "locale": "en-US",
     "offline_only": true,
@@ -24,7 +21,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/clean-home/"
   },
   "date-style": {
-    "bundle_id": "com.nazoauk.datestyle",
     "en_name": "Date -Outfit & Weather Style-",
     "locale": "en-US",
     "offline_only": true,
@@ -32,7 +28,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/date-style/"
   },
   "earth-creator": {
-    "bundle_id": "com.nazoauk.earthcreator",
     "en_name": "Earth Creator",
     "locale": "en-US",
     "offline_only": true,
@@ -40,7 +35,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/earth-creator/"
   },
   "english-world": {
-    "bundle_id": "com.nazoauk.englishworld",
     "en_name": "English World",
     "locale": "en-US",
     "offline_only": true,
@@ -48,7 +42,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/english-world/"
   },
   "family-fit": {
-    "bundle_id": "com.nazoauk.familyfit",
     "en_name": "Family Fit",
     "locale": "en-US",
     "offline_only": true,
@@ -56,7 +49,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/family-fit/"
   },
   "gear-workshop": {
-    "bundle_id": "com.nazoauk.gearworkshop",
     "en_name": "Gear Workshop",
     "locale": "en-US",
     "offline_only": true,
@@ -64,7 +56,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/gear-workshop/"
   },
   "goal-obstacle": {
-    "bundle_id": "com.nazoauk.goalobstacle",
     "en_name": "Goal Obstacle",
     "locale": "en-US",
     "offline_only": true,
@@ -72,7 +63,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/goal-obstacle/"
   },
   "heat-world": {
-    "bundle_id": "com.nazoauk.heatworld",
     "en_name": "Heat World",
     "locale": "en-US",
     "offline_only": true,
@@ -80,7 +70,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/heat-world/"
   },
   "history-globe": {
-    "bundle_id": "com.nazoauk.historyglobe",
     "en_name": "History Globe",
     "locale": "en-US",
     "offline_only": true,
@@ -88,7 +77,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/history-globe/"
   },
   "kanji-forge": {
-    "bundle_id": "com.nazoauk.kanjiforge",
     "en_name": "Kanji Forge",
     "locale": "en-US",
     "offline_only": true,
@@ -96,7 +84,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/kanji-forge/"
   },
   "life-island": {
-    "bundle_id": "com.nazoauk.lifeisland",
     "en_name": "Life Island -Goal Builder-",
     "locale": "en-US",
     "offline_only": true,
@@ -104,7 +91,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/life-island/"
   },
   "light-lab": {
-    "bundle_id": "com.nazoauk.lightlab",
     "en_name": "Light Lab",
     "locale": "en-US",
     "offline_only": true,
@@ -112,7 +98,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/light-lab/"
   },
   "marble-labyrinth": {
-    "bundle_id": "com.nazoauk.marblelabyrinth",
     "en_name": "Marble Labyrinth",
     "locale": "en-US",
     "offline_only": true,
@@ -120,7 +105,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/marble-labyrinth/"
   },
   "packing-master": {
-    "bundle_id": "com.nazoauk.packingmaster",
     "en_name": "Packing Master",
     "locale": "en-US",
     "offline_only": true,
@@ -128,7 +112,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/packing-master/"
   },
   "puni-math": {
-    "bundle_id": "com.nazoauk.punimath",
     "en_name": "Puni Math",
     "locale": "en-US",
     "offline_only": true,
@@ -136,7 +119,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/puni-math/"
   },
   "punitomo": {
-    "bundle_id": "com.nazoauk.punitomo",
     "en_name": "Punitomo",
     "locale": "en-US",
     "offline_only": true,
@@ -144,7 +126,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/punitomo/"
   },
   "strata-explorers": {
-    "bundle_id": "com.nazoauk.strataexplorers",
     "en_name": "Strata Explorers",
     "locale": "en-US",
     "offline_only": true,
@@ -152,7 +133,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/strata-explorers/"
   },
   "water-math": {
-    "bundle_id": "com.nazoauk.watermath",
     "en_name": "Aqua Lab: Water Math",
     "locale": "en-US",
     "offline_only": true,
@@ -160,7 +140,6 @@
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/water-math/"
   },
   "word-architect": {
-    "bundle_id": "com.nazoauk.wordarchitect",
     "en_name": "Word Architect",
     "locale": "en-US",
     "offline_only": true,
