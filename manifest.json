@@ -1,0 +1,370 @@
+{
+  "body-adventure": {
+    "bundle_id": "com.nazoauk.bodyadventure",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/body-adventure/",
+    "en_name": "Body Adventure",
+    "ja_name": "からだの中の大冒険",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/body-adventure/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/body-adventure/ja/",
+      "ko": "https://nazo-auk.github.io/flutter-factory-privacy/body-adventure/ko/",
+      "zh-Hans": "https://nazo-auk.github.io/flutter-factory-privacy/body-adventure/zh-hans/"
+    },
+    "locales": [
+      "ja",
+      "en-US",
+      "zh-Hans",
+      "ko"
+    ],
+    "offline_only": true,
+    "tab": "APP_からだの中の大冒険"
+  },
+  "circuit-world": {
+    "bundle_id": "com.nazoauk.circuitworld",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/circuit-world/",
+    "en_name": "Circuit World",
+    "ja_name": "電気の冒険",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/circuit-world/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/circuit-world/ja/"
+    },
+    "locales": [
+      "ja",
+      "en-US"
+    ],
+    "offline_only": true,
+    "tab": "APP_電気の冒険"
+  },
+  "clean-home": {
+    "bundle_id": "com.nazoauk.cleanhome",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/clean-home/",
+    "en_name": "Home Rescue -Tidy Up Game-",
+    "ja_name": "おうちレスキュー",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/clean-home/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/clean-home/ja/"
+    },
+    "locales": [
+      "ja",
+      "en-US"
+    ],
+    "offline_only": true,
+    "tab": "APP_おうちレスキュー"
+  },
+  "date-style": {
+    "bundle_id": "com.nazoauk.datestyle",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/date-style/",
+    "en_name": "Date -Outfit & Weather Style-",
+    "ja_name": "デート",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/date-style/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/date-style/ja/"
+    },
+    "locales": [
+      "ja",
+      "en-US"
+    ],
+    "offline_only": true,
+    "tab": "APP_デート"
+  },
+  "earth-creator": {
+    "bundle_id": "com.nazoauk.earthcreator",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/earth-creator/",
+    "en_name": "Earth Creator",
+    "ja_name": "地球をつくる手 — Earth Creator",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/earth-creator/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/earth-creator/ja/",
+      "ko": "https://nazo-auk.github.io/flutter-factory-privacy/earth-creator/ko/",
+      "zh-Hans": "https://nazo-auk.github.io/flutter-factory-privacy/earth-creator/zh-hans/"
+    },
+    "locales": [
+      "ja",
+      "en-US",
+      "zh-Hans",
+      "ko"
+    ],
+    "offline_only": true,
+    "tab": "APP_地球をつくる手"
+  },
+  "english-world": {
+    "bundle_id": "com.nazoauk.englishworld",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/english-world/",
+    "en_name": "English World",
+    "ja_name": "英語で動く世界",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/english-world/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/english-world/ja/"
+    },
+    "locales": [
+      "ja",
+      "en-US"
+    ],
+    "offline_only": true,
+    "tab": "APP_英語で動く世界"
+  },
+  "family-fit": {
+    "bundle_id": "com.nazoauk.familyfit",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/family-fit/",
+    "en_name": "Family Fit",
+    "ja_name": "家族の時間パズル",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/family-fit/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/family-fit/ja/"
+    },
+    "locales": [
+      "ja",
+      "en-US"
+    ],
+    "offline_only": true,
+    "tab": "APP_家族の時間パズル"
+  },
+  "gear-workshop": {
+    "bundle_id": "com.nazoauk.gearworkshop",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/gear-workshop/",
+    "en_name": "Gear Workshop",
+    "ja_name": "歯車の発明工房",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/gear-workshop/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/gear-workshop/ja/"
+    },
+    "locales": [
+      "ja",
+      "en-US"
+    ],
+    "offline_only": true,
+    "tab": "APP_歯車の発明工房"
+  },
+  "goal-obstacle": {
+    "bundle_id": "com.nazoauk.goalobstacle",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/goal-obstacle/",
+    "en_name": "Goal Obstacle",
+    "ja_name": "目標の障害物コース",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/goal-obstacle/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/goal-obstacle/ja/",
+      "ko": "https://nazo-auk.github.io/flutter-factory-privacy/goal-obstacle/ko/",
+      "zh-Hans": "https://nazo-auk.github.io/flutter-factory-privacy/goal-obstacle/zh-hans/"
+    },
+    "locales": [
+      "ja",
+      "en-US",
+      "zh-Hans",
+      "ko"
+    ],
+    "offline_only": true,
+    "tab": "APP_目標の障害物コース"
+  },
+  "heat-world": {
+    "bundle_id": "com.nazoauk.heatworld",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/heat-world/",
+    "en_name": "Heat World",
+    "ja_name": "熱の見える世界",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/heat-world/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/heat-world/ja/"
+    },
+    "locales": [
+      "ja",
+      "en-US"
+    ],
+    "offline_only": true,
+    "tab": "APP_熱の見える世界"
+  },
+  "history-globe": {
+    "bundle_id": "com.nazoauk.historyglobe",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/history-globe/",
+    "en_name": "History Globe",
+    "ja_name": "歴史をめぐる地球儀",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/history-globe/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/history-globe/ja/",
+      "zh-Hans": "https://nazo-auk.github.io/flutter-factory-privacy/history-globe/zh-hans/"
+    },
+    "locales": [
+      "ja",
+      "en-US",
+      "zh-Hans"
+    ],
+    "offline_only": true,
+    "tab": "APP_歴史をめぐる地球儀"
+  },
+  "kanji-forge": {
+    "bundle_id": "com.nazoauk.kanjiforge",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/kanji-forge/",
+    "en_name": "Kanji Forge",
+    "ja_name": "漢字の合体工房",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/kanji-forge/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/kanji-forge/ja/"
+    },
+    "locales": [
+      "ja",
+      "en-US"
+    ],
+    "offline_only": true,
+    "tab": "APP_漢字の合体工房"
+  },
+  "life-island": {
+    "bundle_id": "com.nazoauk.lifeisland",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/life-island/",
+    "en_name": "Life Island -Goal Builder-",
+    "ja_name": "人生の島",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/life-island/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/life-island/ja/"
+    },
+    "locales": [
+      "ja",
+      "en-US"
+    ],
+    "offline_only": true,
+    "tab": "APP_人生の島"
+  },
+  "light-lab": {
+    "bundle_id": "com.nazoauk.lightlab",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/light-lab/",
+    "en_name": "Light Lab",
+    "ja_name": "光と鏡の迷宮",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/light-lab/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/light-lab/ja/"
+    },
+    "locales": [
+      "ja",
+      "en-US"
+    ],
+    "offline_only": true,
+    "tab": "APP_光と鏡の迷宮"
+  },
+  "marble-labyrinth": {
+    "bundle_id": "com.nazoauk.marblelabyrinth",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/marble-labyrinth/",
+    "en_name": "Marble Labyrinth",
+    "ja_name": "ビー玉迷路",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/marble-labyrinth/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/marble-labyrinth/ja/"
+    },
+    "locales": [
+      "ja",
+      "en-US"
+    ],
+    "offline_only": true,
+    "tab": "APP_ビー玉迷路"
+  },
+  "packing-master": {
+    "bundle_id": "com.nazoauk.packingmaster",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/packing-master/",
+    "en_name": "Packing Master",
+    "ja_name": "荷造りパズル",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/packing-master/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/packing-master/ja/"
+    },
+    "locales": [
+      "ja",
+      "en-US"
+    ],
+    "offline_only": true,
+    "tab": "APP_荷造りパズル"
+  },
+  "puni-math": {
+    "bundle_id": "com.nazoauk.punimath",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/puni-math/",
+    "en_name": "Puni Math",
+    "ja_name": "ぷに算",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/puni-math/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/puni-math/ja/",
+      "ko": "https://nazo-auk.github.io/flutter-factory-privacy/puni-math/ko/",
+      "zh-Hans": "https://nazo-auk.github.io/flutter-factory-privacy/puni-math/zh-hans/"
+    },
+    "locales": [
+      "ja",
+      "en-US",
+      "zh-Hans",
+      "ko"
+    ],
+    "offline_only": true,
+    "tab": "APP_ぷに算"
+  },
+  "punitomo": {
+    "bundle_id": "com.nazoauk.punitomo",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/punitomo/",
+    "en_name": "Punitomo",
+    "ja_name": "ぷにとも",
+    "locale_urls": {
+      "de-DE": "https://nazo-auk.github.io/flutter-factory-privacy/punitomo/de/",
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/punitomo/en/",
+      "es-ES": "https://nazo-auk.github.io/flutter-factory-privacy/punitomo/es/",
+      "fr-FR": "https://nazo-auk.github.io/flutter-factory-privacy/punitomo/fr/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/punitomo/ja/",
+      "ko": "https://nazo-auk.github.io/flutter-factory-privacy/punitomo/ko/",
+      "zh-Hans": "https://nazo-auk.github.io/flutter-factory-privacy/punitomo/zh-hans/"
+    },
+    "locales": [
+      "ja",
+      "en-US",
+      "zh-Hans",
+      "ko",
+      "fr-FR",
+      "de-DE",
+      "es-ES"
+    ],
+    "offline_only": true,
+    "tab": "APP_ぷにとも"
+  },
+  "strata-explorers": {
+    "bundle_id": "com.nazoauk.strataexplorers",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/strata-explorers/",
+    "en_name": "Strata Explorers",
+    "ja_name": "地層の発掘探検隊",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/strata-explorers/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/strata-explorers/ja/"
+    },
+    "locales": [
+      "ja",
+      "en-US"
+    ],
+    "offline_only": true,
+    "tab": "APP_地層の発掘探検隊"
+  },
+  "water-math": {
+    "bundle_id": "com.nazoauk.watermath",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/water-math/",
+    "en_name": "Aqua Lab: Water Math",
+    "ja_name": "水の算数",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/water-math/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/water-math/ja/"
+    },
+    "locales": [
+      "ja",
+      "en-US"
+    ],
+    "offline_only": true,
+    "tab": "APP_水の算数"
+  },
+  "word-architect": {
+    "bundle_id": "com.nazoauk.wordarchitect",
+    "common_url": "https://nazo-auk.github.io/flutter-factory-privacy/word-architect/",
+    "en_name": "Word Architect",
+    "ja_name": "ことばの建築家",
+    "locale_urls": {
+      "en-US": "https://nazo-auk.github.io/flutter-factory-privacy/word-architect/en/",
+      "ja": "https://nazo-auk.github.io/flutter-factory-privacy/word-architect/ja/",
+      "ko": "https://nazo-auk.github.io/flutter-factory-privacy/word-architect/ko/",
+      "zh-Hans": "https://nazo-auk.github.io/flutter-factory-privacy/word-architect/zh-hans/"
+    },
+    "locales": [
+      "ja",
+      "en-US",
+      "zh-Hans",
+      "ko"
+    ],
+    "offline_only": true,
+    "tab": "APP_ことばの建築家"
+  }
+}
