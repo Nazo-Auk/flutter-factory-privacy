@@ -6,6 +6,13 @@
     "tab": "APP_からだの中の大冒険",
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/body-adventure/"
   },
+  "bot-route-logic": {
+    "en_name": "Bot Route -Logic Coding-",
+    "locale": "en-US",
+    "offline_only": true,
+    "tab": "APP_ロボットの宅配ルート",
+    "url": "https://nazo-auk.github.io/flutter-factory-privacy/bot-route-logic/"
+  },
   "circuit-world": {
     "en_name": "Circuit World",
     "locale": "en-US",
