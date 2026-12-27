@@ -152,5 +152,12 @@
     "offline_only": true,
     "tab": "APP_ことばの建築家",
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/word-architect/"
+  },
+  "zubasan": {
+    "en_name": "SpotOn 3! -Party Ranking Game-",
+    "locale": "en-US",
+    "offline_only": true,
+    "tab": "APP_ズバサン",
+    "url": "https://nazo-auk.github.io/flutter-factory-privacy/zubasan/"
   }
 }
