@@ -111,6 +111,13 @@
     "tab": "APP_ビー玉迷路",
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/marble-labyrinth/"
   },
+  "mol-kun-lab": {
+    "en_name": "Mol-kun -Atom & Molecule Lab-",
+    "locale": "en-US",
+    "offline_only": true,
+    "tab": "APP_分子くん",
+    "url": "https://nazo-auk.github.io/flutter-factory-privacy/mol-kun-lab/"
+  },
   "packing-master": {
     "en_name": "Packing Master",
     "locale": "en-US",
