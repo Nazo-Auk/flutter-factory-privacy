@@ -146,6 +146,13 @@
     "tab": "APP_地層の発掘探検隊",
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/strata-explorers/"
   },
+  "three-slot-english": {
+    "en_name": "3-Slot English -Easy Verbs-",
+    "locale": "en-US",
+    "offline_only": true,
+    "tab": "LOCAL_three_slot_english",
+    "url": "https://nazo-auk.github.io/flutter-factory-privacy/three-slot-english/"
+  },
   "water-math": {
     "en_name": "Aqua Lab: Water Math",
     "locale": "en-US",
