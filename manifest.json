@@ -153,6 +153,13 @@
     "tab": "LOCAL_three_slot_english",
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/three-slot-english/"
   },
+  "volt-duel": {
+    "en_name": "Finger Bomb Battle",
+    "locale": "en-US",
+    "offline_only": true,
+    "tab": "LOCAL_volt_duel",
+    "url": "https://nazo-auk.github.io/flutter-factory-privacy/volt-duel/"
+  },
   "water-math": {
     "en_name": "Aqua Lab: Water Math",
     "locale": "en-US",
