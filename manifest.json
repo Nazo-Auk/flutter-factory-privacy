@@ -139,6 +139,13 @@
     "tab": "APP_ぷにとも",
     "url": "https://nazo-auk.github.io/flutter-factory-privacy/punitomo/"
   },
+  "samon": {
+    "en_name": "SAMON - Sand Garden",
+    "locale": "en-US",
+    "offline_only": true,
+    "tab": "LOCAL_samon",
+    "url": "https://nazo-auk.github.io/flutter-factory-privacy/samon/"
+  },
   "strata-explorers": {
     "en_name": "Strata Explorers",
     "locale": "en-US",
